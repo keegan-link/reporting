@@ -1,5 +1,5 @@
 # Terraform state and working directory
 *.tfstate
 *.tfstate.*
-.terraform/
+.terraform/*
 test-data/*
