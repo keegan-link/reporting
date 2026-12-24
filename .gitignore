@@ -3,5 +3,6 @@
 *.tfstate.*
 terraform/.terraform/*
 pre-tf/.terraform/*
+.terraform.lock.hcl
 
 test-data/*
